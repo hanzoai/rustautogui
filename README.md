@@ -2,6 +2,8 @@
 
 # RustAutoGUI
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/rustautogui&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/rustautogui&ref=main&action=edit)
+
 RustAutoGUI crate, made after Al Sweigarts library PyAutoGUI for python.
 
 RustAutoGUI allows you to control the mouse and keyboard to automate interactions with other applications.
