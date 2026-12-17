@@ -10,7 +10,7 @@ name: Code formatting check
 jobs:
   fmt:
     name: Rustfmt
-    runs-on: hanzo-build-linux-amd64
+    runs-on: linux-amd64
     steps:
       - uses: actions/checkout@v4
       - name: Use the latest stable rustc

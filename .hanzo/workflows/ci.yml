@@ -10,7 +10,7 @@ name: Continuous integration
 jobs:
   ci:
     name: CI
-    runs-on: hanzo-build-linux-amd64
+    runs-on: linux-amd64
     needs: [check]
     if: always()
     steps:
@@ -21,7 +21,7 @@ jobs:
     strategy:
       matrix:
         feature: [lite, full, opencl, dev]
-    runs-on: hanzo-build-linux-amd64
+    runs-on: linux-amd64
     steps:
       - uses: actions/checkout@v4
 

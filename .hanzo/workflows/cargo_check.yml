@@ -10,7 +10,7 @@ name: Cargo.toml validation
 jobs:
   check-cargo-toml:
     name: Check Cargo.toml consistency
-    runs-on: hanzo-build-linux-amd64
+    runs-on: linux-amd64
     steps:
       - uses: actions/checkout@v4
 
