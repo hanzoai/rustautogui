@@ -10,7 +10,7 @@ name: Clippy
 jobs:
   clippy-check:
     name: Clippy
-    runs-on: hanzo-build-linux-amd64
+    runs-on: linux-amd64
     steps:
       - uses: actions/checkout@v4
 
